@@ -46,7 +46,7 @@ It contains the questions, a list of five choices and the correct answer, that i
 
    should be
 
-`To be or not to be?;That's**_**the**_**question;What**_**is**_**nobler**_**to**_**the**_**soul;True;False;Maybe;That's**_**the**_**question**
+`To be or not to be?;That's**_**the**_**question;What**_**is**_**nobler**_**to**_**the**_**soul;True;False;Maybe;That's**_**the**_**question**`
 
 We're making our efforts to accept spaces or to confirm that it's not possible anyway. There's an issue on (Github) to try to solve this problem.
 
