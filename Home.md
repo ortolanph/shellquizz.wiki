@@ -36,6 +36,6 @@ These are the bugs that are known to the development team:
 
 **5. How to create a quizz**
 
-Refer to HowTo document.
+Refer to [[How to Create a Quizz|HowTo]] document.
 
 Thanks for using shellquiz! Have fun!
