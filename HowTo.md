@@ -4,22 +4,17 @@ shellquizz - How to
 Quizz Model
 -----------
 
-  <a name="model"><h2>1. Quizz Model</h2></a>
-  <p>The quizzes on this game are consisted in three files:
-   <ul>
-    <li>a quizz file, where there are some configurations and pointers to about file and questions files</li>
-    <li>an about file, that is a html file that will be displayed before the questions</li>
-    <li>a questions file, where there are the questions</li>
-   </ul>
-  </p>
-  <a href="#toc">Table of Contents</a>
+The quizzes on this game are consisted in three files:
 
+1. a quizz file, where there are some configurations and pointers to about file and questions files
+2. an about file, that is a html file that will be displayed before the questions
+3. a questions file, where there are the questions
 
 Creating the `.quizz` file
 --------------------------
 
-  <a name="quizzfile"><h2>2. Creating the <code>.quizz</code> file</h2></a>
-  <p>The quizz file is just a <code>key-value</code> file. The layout should be:</p>
+The quizz file is just a <code>key-value</code> file. The layout should be:
+
   <table>
    <tr><td><strong>Key</strong></td><td><strong>Meaning</strong></td></tr>
    <tr><td><code>quizz.title</code></td><td>The title of the quizz</td></tr>
@@ -28,39 +23,38 @@ Creating the `.quizz` file
    <tr><td><code>quizz.questions</code></td><td>The question file</td></tr>
    <tr><td><code>quizz.about</code></td><td>The about file</td></tr>
   </table>
-  <a href="#toc">Table of Contents</a>
 
 Creating the `.about` file
 --------------------------
 
-  <a name="aboutfile"><h2>3. Creating the <code>.about</code> file</a></h2></a>
-  <p>Just create a simple html file and tell everybody why they should play your quizz!</p>
-  <a href="#toc">Table of Contents</a>
+Just create a simple html file and tell everybody why they should play your quizz!
 
 Creating the `.questions` file
 ------------------------------
 
-  <a name="questionsfile"><h2>4. Creating the <code>.questions</code> file</h2></a>
-  <p>The <code>.questions</code> file represents a list of the questions that the program will read and show to to user.</p>
-  <p>It contains the questions, a list of five choice and the correct answer, that is one of the choices listed before, like the layout below:</p>
-  <p><code>QUESTION<strong>;</strong>CHOICE_1<strong>;</strong>CHOICE_2<strong>;</strong>CHOICE_3<strong>;</strong>CHOICE_4<strong>;</strong>CHOICE_5<strong>;</strong>ANSWER</code>
-  </p>
-  <p>
-   <strong>WARNING:</strong>
-   Due to a known bug, if the choices or answer contains blank spaces. Replace by underscore. E.g.:<br/>
-   <code>To be or not to be?;That's the question;What is nobler to the soul;True;False;Maybe;That's the question</code><br/>
-   should be<br/>
-   <code>To be or not to be?;That's<strong>_</strong>the<strong>_</strong>question;What<strong>_</strong>is<strong>_</strong>nobler<strong>_</strong>to<strong>_</strong>the<strong>_</strong>soul;True;False;Maybe;That's<strong>_</strong>the<strong>_</strong>question</code><br/>
-  </p>
-  <p>We're making our efforts to accept spaces or to confirm that it's not possible anyway.</p>
-  <a href="#toc">Table of Contents</a>
+The `.questions` file represents a list of the questions that the program will read and show to the player.
+
+It contains the questions, a list of five choices and the correct answer, that is one of the choices listed before, like the layout below:
+
+`QUESTION;CHOICE_1;CHOICE_2;CHOICE_3;CHOICE_4;>CHOICE_5;ANSWER
+  
+**WARNING:**
+
+   Due to a known bug, if the choices or answer contains blank spaces. Replace by underscore. E.g.:
+
+`To be or not to be?;That's the question;What is nobler to the soul;True;False;Maybe;That's the question`
+
+   should be
+
+`To be or not to be?;That's**_**the**_**question;What**_**is**_**nobler**_**to**_**the**_**soul;True;False;Maybe;That's**_**the**_**question**
+
+We're making our efforts to accept spaces or to confirm that it's not possible anyway. There's an issue on (Github) to try to solve this problem.
 
 Installing
 ----------
 
- <a name="installing"><h2>5. Installing</h2></a>
-  <p>Just place the three files into the <code>/usr/share/shellquizz/quizzes</code> folder to start all the fun!</p>
-  <p><strong>IMPORTANT:</strong>You must have admin rights to install a new quizz. I'm researching to make it easier to users to install new quizzes. Someday I will put this on <code>$HOME/.shellquizz/quizzes</code> folder, just to you create your own quizz.</p>
-  <a href="#toc">Table of Contents</a>
+Just place the three files into the `/usr/share/shellquizz/quizzes` folder to start all the fun!
+
+**IMPORTANT:** You must have admin rights to install a new quizz. I'm researching a way to make it easier to users install new quizzes. Someday I will put this on home folder, just to you create your own quizz.
 
 Thanks for using shellquiz! Have fun!
