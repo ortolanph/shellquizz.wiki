@@ -36,7 +36,7 @@ The `.questions` file represents a list of the questions that the program will r
 
 It contains the questions, a list of five choices and the correct answer, that is one of the choices listed before, like the layout below:
 
-`QUESTION;CHOICE_1;CHOICE_2;CHOICE_3;CHOICE_4;>CHOICE_5;ANSWER
+`QUESTION;CHOICE_1;CHOICE_2;CHOICE_3;CHOICE_4;>CHOICE_5;ANSWER`
   
 **WARNING:**
 
@@ -46,7 +46,7 @@ It contains the questions, a list of five choices and the correct answer, that i
 
    should be
 
-`To be or not to be?;That's**_**the**_**question;What**_**is**_**nobler**_**to**_**the**_**soul;True;False;Maybe;That's**_**the**_**question**`
+`To be or not to be?;That's_the_question;What_is_nobler_to_the_soul;True;False;Maybe;That's_the_question`
 
 We're making our efforts to accept spaces or to confirm that it's not possible anyway. There's an issue on (Github) to try to solve this problem.
 
