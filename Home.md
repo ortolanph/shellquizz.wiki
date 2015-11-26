@@ -1,14 +1,13 @@
 shellquizz
 ==========
 
-Read Me
--------
-
-**1. About**
+About
+-----
 
 `shellquizz` is a Zenity based quizz made with shellscript. It supports Zenity version 3.4.0 and bash 4.2.25(1)-release.
 
-**2. Developer Information**
+Developer Information
+---------------------
 
 This project was developed by Paulo Henrique Ortolan (paulo.ortolan `at` gmail.com). He is a Java developer in Brazil, but he also develops in other languages as Haskell, Scala and Shellscript just for fun.
 
@@ -16,7 +15,8 @@ Access his page on [github](https://github.com/ortolanph) for more information.
 
 He also has [a blog about Java](http://javalotofbeans.blogspot.com.br/) that he also uses to other languages as cited before.
 
-**3. Instructions**
+Instructions
+------------
 
 To start the fun, first you have to install the package in your Ubuntu-like Linux system and search for `shellquizz` menu item.
 
@@ -28,13 +28,16 @@ The file already have the executable bit, just to prevent from the following err
 
 `bash: ./shellquizz.sh: Permission denied`
 
-**4. Known Bugs**
+Known Bugs
+----------
 
 These are the bugs that are known to the development team:
 
-   1. Questions should not cointain " ". Use "_" instead.
+   * [[Bug 1|https://github.com/ortolanph/shellquizz/issues/1]] Questions should not cointain " ". Use "_" instead.
+   * [[Bug 2|https://github.com/ortolanph/shellquizz/issues/2]] Quizzes must not be on installation folder
 
-**5. How to create a quizz**
+How to create a quizz
+---------------------
 
 Refer to [[How to Create a Quizz|HowTo]] document.
 
