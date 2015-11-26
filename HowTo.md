@@ -1,23 +1,8 @@
-<html>
- <head>
-  <meta http-equiv="Content-Type" content="text/html" charset=utf-8">
-  <title>Shell Quizz - How to</title>
- </head>
- <body style="font-family: sans">
-  <h1>Shell Quizz</h1>
-  <h2>How to</h2>
+shellquizz - How to
+===================
 
-  <p><code>shellquiz</code> is a Zenity based quizz made with shellscript. It supports Zenity version 3.4.0 and bash 4.2.25(1)-release.</p>
-
-  <a name="toc"><h2>Table of Cotents</h2></a>
-  <ol>
-   <li><a href="#model">Quizz Model</a></li>
-   <li><a href="#quizzfile">Creating the <code>.quizz</code> file</a></li>
-   <li><a href="#aboutfile">Creating the <code>.about</code> file</a></li>
-   <li><a href="#questionsfile">Creating the <code>.questions</code> file</a></li>
-   <li><a href="#installing">Installing</a></li>
-   <li><a href="#skipping">Skipping this screen</a></li>
-  </ol>
+Quizz Model
+-----------
 
   <a name="model"><h2>1. Quizz Model</h2></a>
   <p>The quizzes on this game are consisted in three files:
@@ -28,7 +13,11 @@
    </ul>
   </p>
   <a href="#toc">Table of Contents</a>
-  
+
+
+Creating the `.quizz` file
+--------------------------
+
   <a name="quizzfile"><h2>2. Creating the <code>.quizz</code> file</h2></a>
   <p>The quizz file is just a <code>key-value</code> file. The layout should be:</p>
   <table>
@@ -41,9 +30,15 @@
   </table>
   <a href="#toc">Table of Contents</a>
 
+Creating the `.about` file
+--------------------------
+
   <a name="aboutfile"><h2>3. Creating the <code>.about</code> file</a></h2></a>
   <p>Just create a simple html file and tell everybody why they should play your quizz!</p>
   <a href="#toc">Table of Contents</a>
+
+Creating the `.questions` file
+------------------------------
 
   <a name="questionsfile"><h2>4. Creating the <code>.questions</code> file</h2></a>
   <p>The <code>.questions</code> file represents a list of the questions that the program will read and show to to user.</p>
@@ -60,16 +55,12 @@
   <p>We're making our efforts to accept spaces or to confirm that it's not possible anyway.</p>
   <a href="#toc">Table of Contents</a>
 
+Installing
+----------
 
-  <a name="installing"><h2>5. Installing</h2></a>
+ <a name="installing"><h2>5. Installing</h2></a>
   <p>Just place the three files into the <code>/usr/share/shellquizz/quizzes</code> folder to start all the fun!</p>
   <p><strong>IMPORTANT:</strong>You must have admin rights to install a new quizz. I'm researching to make it easier to users to install new quizzes. Someday I will put this on <code>$HOME/.shellquizz/quizzes</code> folder, just to you create your own quizz.</p>
   <a href="#toc">Table of Contents</a>
 
-  <a name="skipping"><h2>6. Skipping this screen</h2></a>
-  <p>To disable this screen, edit the configuration file <code>shellquizz.conf</code> and modify the variable <code>howto</code> to <code>0</code>.</p>
-  <a href="#toc">Table of Contents</a>
-
-  <p>Thanks for using shellquiz! Have fun!</p>
- </body>
-</html>
+Thanks for using shellquiz! Have fun!
