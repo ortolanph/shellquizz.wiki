@@ -48,13 +48,13 @@ It contains the questions, a list of five choices and the correct answer, that i
 
 `To be or not to be?;That's_the_question;What_is_nobler_to_the_soul;True;False;Maybe;That's_the_question`
 
-We're making our efforts to accept spaces or to confirm that it's not possible anyway. There's an issue on (Github) to try to solve this problem.
+We're making our efforts to accept spaces or to confirm that it's not possible anyway. There's an issue on (Github) to try to solve this problem. [[Issue 1|https://github.com/ortolanph/shellquizz/issues/1]]
 
 Installing
 ----------
 
 Just place the three files into the `/usr/share/shellquizz/quizzes` folder to start all the fun!
 
-**IMPORTANT:** You must have admin rights to install a new quizz. I'm researching a way to make it easier to users install new quizzes. Someday I will put this on home folder, just to you create your own quizz.
+**IMPORTANT:** You must have admin rights to install a new quizz. I'm researching a way to make it easier to users install new quizzes. Someday I will put this on home folder, just to you create your own quizz. [[Issue 2|https://github.com/ortolanph/shellquizz/issues/2]]
 
 Thanks for using shellquiz! Have fun!
