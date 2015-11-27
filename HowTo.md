@@ -55,6 +55,6 @@ Installing
 
 Just place the three files into the `%HOME/./shellquizz/quizzes` folder to start all the fun!
 
-**NOTE:** This closes issue 2 and allows the user to install created quizzes. Enjoy! [[Issue 2|https://github.com/ortolanph/shellquizz/issues/2]]
+**NOTE:** This closes [[Issue 2|https://github.com/ortolanph/shellquizz/issues/2]] and allows the user to install created quizzes. Enjoy!
 
 Thanks for using shellquiz! Have fun!
