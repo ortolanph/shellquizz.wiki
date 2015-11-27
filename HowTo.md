@@ -53,7 +53,7 @@ We're making our efforts to accept spaces or to confirm that it's not possible a
 Installing
 ----------
 
-Just place the three files into the `/usr/share/shellquizz/quizzes` folder to start all the fun!
+Just place the three files into the `%HOME` folder to start all the fun!
 
 **IMPORTANT:** You must have admin rights to install a new quizz. I'm researching a way to make it easier to users install new quizzes. Someday I will put this on home folder, just to you create your own quizz. [[Issue 2|https://github.com/ortolanph/shellquizz/issues/2]]
 
